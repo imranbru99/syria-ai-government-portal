@@ -1,0 +1,655 @@
+{
+  "name": "Syria",
+  "slug": "syria",
+  "iso2": "SY",
+  "accent": "#CE1126",
+  "capital": "Damascus",
+  "officialName": "Syrian Arab Republic",
+  "tagline": "Damascus transitional government under President Ahmed al-Sharaa",
+  "population": "≈24 million",
+  "departmentsOnline": 10,
+  "languages": [
+    "Arabic"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "Follows the transitional presidency of Ahmed al-Sharaa in Damascus",
+    "Does not invent a prime minister after that office was abolished",
+    "Routes by governorate, district and subdistrict"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "interior",
+    "foreign",
+    "finance",
+    "justice"
+  ],
+  "nationalFocus": "Damascus civil records, health referrals and school certificates under the transitional presidency.",
+  "geo": {
+    "levels": [
+      "Governorate",
+      "District",
+      "Subdistrict"
+    ],
+    "regions": [
+      {
+        "name": "Damascus",
+        "districts": [
+          {
+            "name": "Damascus",
+            "areas": [
+              "Old City",
+              "Mazzeh",
+              "Midan"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rif Dimashq",
+        "districts": [
+          {
+            "name": "Douma",
+            "areas": [
+              "Douma"
+            ]
+          },
+          {
+            "name": "Darayya",
+            "areas": [
+              "Darayya"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Aleppo",
+        "districts": [
+          {
+            "name": "Mount Simeon",
+            "areas": [
+              "Aleppo",
+              "Salah al-Din"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Homs",
+        "districts": [
+          {
+            "name": "Homs",
+            "areas": [
+              "Homs",
+              "Al-Waer"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hama",
+        "districts": [
+          {
+            "name": "Hama",
+            "areas": [
+              "Hama"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Latakia",
+        "districts": [
+          {
+            "name": "Latakia",
+            "areas": [
+              "Latakia"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Idlib",
+        "districts": [
+          {
+            "name": "Idlib",
+            "areas": [
+              "Idlib"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Daraa",
+        "districts": [
+          {
+            "name": "Daraa",
+            "areas": [
+              "Daraa"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "As-Suwayda",
+        "districts": [
+          {
+            "name": "As-Suwayda",
+            "areas": [
+              "As-Suwayda"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Deir ez-Zor",
+        "districts": [
+          {
+            "name": "Deir ez-Zor",
+            "areas": [
+              "Deir ez-Zor"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Unitary presidential republic in a transitional period. The president is head of state and head of government after the prime minister's office was abolished.",
+  "executive": "Checked 2 December 2026: Ahmed al-Sharaa is president of Syria and serves as both head of state and head of government. The transitional administration sits in Damascus. The separate office of prime minister was abolished when the transitional government was established.",
+  "repoDescription": "Citizen desk for Syria following the transitional government in Damascus under President Ahmed al-Sharaa, including interior, health and education ministries. By Imran Ahmed (imrandev.bd).",
+  "sources": [
+    "https://www.egov.sy/",
+    "https://mofaex.gov.sy/"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "HeartPulse",
+      "description": "The health ministry in Damascus sets hospital policy, essential medicines and public-health notices for the governorates.",
+      "services": [
+        {
+          "name": "Hospital referral",
+          "description": "Hospital referral is handled by Ministry of Health for a resident of Syria."
+        },
+        {
+          "name": "Essential medicines list",
+          "description": "Essential medicines list is handled by Ministry of Health for a resident of Syria."
+        },
+        {
+          "name": "Public-health notice",
+          "description": "Public-health notice is handled by Ministry of Health for a resident of Syria."
+        }
+      ],
+      "commonIssues": [
+        "Hospital referral does not show the applicant in Syria",
+        "Essential medicines list was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Health record"
+      ],
+      "documentTips": [
+        "Start Hospital referral only after the identity document matches the spelling held by Ministry of Health.",
+        "Keep the receipt for Essential medicines list; local counters in Syria ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Hospital referral",
+          "steps": [
+            {
+              "title": "Confirm Hospital referral",
+              "body": "Check that Ministry of Health is the body that accepts Hospital referral for a resident of Syria, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Hospital referral. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Hospital referral and save the reference number. Use it if you later ask about Public-health notice."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "The education ministry runs the basic and secondary certificate examinations and school records.",
+      "services": [
+        {
+          "name": "Basic education certificate",
+          "description": "Basic education certificate is handled by Ministry of Education for a resident of Syria."
+        },
+        {
+          "name": "Secondary certificate",
+          "description": "Secondary certificate is handled by Ministry of Education for a resident of Syria."
+        },
+        {
+          "name": "School record extract",
+          "description": "School record extract is handled by Ministry of Education for a resident of Syria."
+        }
+      ],
+      "commonIssues": [
+        "Basic education certificate does not show the applicant in Syria",
+        "Secondary certificate was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Education record"
+      ],
+      "documentTips": [
+        "Start Basic education certificate only after the identity document matches the spelling held by Ministry of Education.",
+        "Keep the receipt for Secondary certificate; local counters in Syria ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Basic education certificate",
+          "steps": [
+            {
+              "title": "Confirm Basic education certificate",
+              "body": "Check that Ministry of Education is the body that accepts Basic education certificate for a resident of Syria, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Basic education certificate. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Basic education certificate and save the reference number. Use it if you later ask about School record extract."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of Interior",
+      "icon": "Shield",
+      "description": "The interior ministry covers civil status, the police and internal administration under the transitional government.",
+      "services": [
+        {
+          "name": "Civil status extract",
+          "description": "Civil status extract is handled by Ministry of Interior for a resident of Syria."
+        },
+        {
+          "name": "Police report",
+          "description": "Police report is handled by Ministry of Interior for a resident of Syria."
+        },
+        {
+          "name": "Internal travel query",
+          "description": "Internal travel query is handled by Ministry of Interior for a resident of Syria."
+        }
+      ],
+      "commonIssues": [
+        "Civil status extract does not show the applicant in Syria",
+        "Police report was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Interior record"
+      ],
+      "documentTips": [
+        "Start Civil status extract only after the identity document matches the spelling held by Ministry of Interior.",
+        "Keep the receipt for Police report; local counters in Syria ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Civil status extract",
+          "steps": [
+            {
+              "title": "Confirm Civil status extract",
+              "body": "Check that Ministry of Interior is the body that accepts Civil status extract for a resident of Syria, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Civil status extract. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Civil status extract and save the reference number. Use it if you later ask about Internal travel query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "foreign",
+      "name": "Ministry of Foreign Affairs",
+      "icon": "Globe",
+      "description": "Foreign affairs runs Syrian missions and consular help for citizens abroad. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Consular assistance",
+          "description": "Consular assistance is handled by Ministry of Foreign Affairs for a resident of Syria."
+        },
+        {
+          "name": "Document legalisation",
+          "description": "Document legalisation is handled by Ministry of Foreign Affairs for a resident of Syria."
+        },
+        {
+          "name": "Mission appointment",
+          "description": "Mission appointment is handled by Ministry of Foreign Affairs for a resident of Syria."
+        }
+      ],
+      "commonIssues": [
+        "Consular assistance does not show the applicant in Syria",
+        "Document legalisation was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Foreign Affairs record"
+      ],
+      "documentTips": [
+        "Start Consular assistance only after the identity document matches the spelling held by Ministry of Foreign Affairs.",
+        "Keep the receipt for Document legalisation; local counters in Syria ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular assistance",
+          "steps": [
+            {
+              "title": "Confirm Consular assistance",
+              "body": "Check that Ministry of Foreign Affairs is the body that accepts Consular assistance for a resident of Syria, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Consular assistance. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Consular assistance and save the reference number. Use it if you later ask about Mission appointment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "Finance covers the budget, customs and tax administration of the transitional government.",
+      "services": [
+        {
+          "name": "Tax registration",
+          "description": "Tax registration is handled by Ministry of Finance for a resident of Syria."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is handled by Ministry of Finance for a resident of Syria."
+        },
+        {
+          "name": "Treasury payment",
+          "description": "Treasury payment is handled by Ministry of Finance for a resident of Syria."
+        }
+      ],
+      "commonIssues": [
+        "Tax registration does not show the applicant in Syria",
+        "Customs declaration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Finance record"
+      ],
+      "documentTips": [
+        "Start Tax registration only after the identity document matches the spelling held by Ministry of Finance.",
+        "Keep the receipt for Customs declaration; local counters in Syria ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Tax registration",
+          "steps": [
+            {
+              "title": "Confirm Tax registration",
+              "body": "Check that Ministry of Finance is the body that accepts Tax registration for a resident of Syria, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Tax registration. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Tax registration and save the reference number. Use it if you later ask about Treasury payment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Ministry of Justice",
+      "icon": "Scale",
+      "description": "Justice covers the courts, the public prosecution and civil documentation that is not held by the interior ministry.",
+      "services": [
+        {
+          "name": "Court filing",
+          "description": "Court filing is handled by Ministry of Justice for a resident of Syria."
+        },
+        {
+          "name": "Notary enquiry",
+          "description": "Notary enquiry is handled by Ministry of Justice for a resident of Syria."
+        },
+        {
+          "name": "Prosecution complaint",
+          "description": "Prosecution complaint is handled by Ministry of Justice for a resident of Syria."
+        }
+      ],
+      "commonIssues": [
+        "Court filing does not show the applicant in Syria",
+        "Notary enquiry was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Justice record"
+      ],
+      "documentTips": [
+        "Start Court filing only after the identity document matches the spelling held by Ministry of Justice.",
+        "Keep the receipt for Notary enquiry; local counters in Syria ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Court filing",
+          "steps": [
+            {
+              "title": "Confirm Court filing",
+              "body": "Check that Ministry of Justice is the body that accepts Court filing for a resident of Syria, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Court filing. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Court filing and save the reference number. Use it if you later ask about Prosecution complaint."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "local",
+      "name": "Ministry of Local Administration",
+      "icon": "Building2",
+      "description": "Local administration works with governorates on municipalities, services and reconstruction permits.",
+      "services": [
+        {
+          "name": "Municipal service request",
+          "description": "Municipal service request is handled by Ministry of Local Administration for a resident of Syria."
+        },
+        {
+          "name": "Reconstruction permit",
+          "description": "Reconstruction permit is handled by Ministry of Local Administration for a resident of Syria."
+        },
+        {
+          "name": "Governorate coordination",
+          "description": "Governorate coordination is handled by Ministry of Local Administration for a resident of Syria."
+        }
+      ],
+      "commonIssues": [
+        "Municipal service request does not show the applicant in Syria",
+        "Reconstruction permit was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Local Administration record"
+      ],
+      "documentTips": [
+        "Start Municipal service request only after the identity document matches the spelling held by Ministry of Local Administration.",
+        "Keep the receipt for Reconstruction permit; local counters in Syria ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Municipal service request",
+          "steps": [
+            {
+              "title": "Confirm Municipal service request",
+              "body": "Check that Ministry of Local Administration is the body that accepts Municipal service request for a resident of Syria, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Municipal service request. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Municipal service request and save the reference number. Use it if you later ask about Governorate coordination."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "social",
+      "name": "Ministry of Social Affairs and Labour",
+      "icon": "HandHeart",
+      "description": "Social affairs and labour cover social support, labour complaints and associations.",
+      "services": [
+        {
+          "name": "Social support file",
+          "description": "Social support file is handled by Ministry of Social Affairs and Labour for a resident of Syria."
+        },
+        {
+          "name": "Labour complaint",
+          "description": "Labour complaint is handled by Ministry of Social Affairs and Labour for a resident of Syria."
+        },
+        {
+          "name": "Association registration",
+          "description": "Association registration is handled by Ministry of Social Affairs and Labour for a resident of Syria."
+        }
+      ],
+      "commonIssues": [
+        "Social support file does not show the applicant in Syria",
+        "Labour complaint was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Social Affairs and Labour record"
+      ],
+      "documentTips": [
+        "Start Social support file only after the identity document matches the spelling held by Ministry of Social Affairs and Labour.",
+        "Keep the receipt for Labour complaint; local counters in Syria ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Social support file",
+          "steps": [
+            {
+              "title": "Confirm Social support file",
+              "body": "Check that Ministry of Social Affairs and Labour is the body that accepts Social support file for a resident of Syria, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Social support file. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Social support file and save the reference number. Use it if you later ask about Association registration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture",
+      "icon": "Wheat",
+      "description": "Agriculture covers planting seasons, animal health and irrigation coordination in the governorates.",
+      "services": [
+        {
+          "name": "Planting-season notice",
+          "description": "Planting-season notice is handled by Ministry of Agriculture for a resident of Syria."
+        },
+        {
+          "name": "Animal-health certificate",
+          "description": "Animal-health certificate is handled by Ministry of Agriculture for a resident of Syria."
+        },
+        {
+          "name": "Irrigation query",
+          "description": "Irrigation query is handled by Ministry of Agriculture for a resident of Syria."
+        }
+      ],
+      "commonIssues": [
+        "Planting-season notice does not show the applicant in Syria",
+        "Animal-health certificate was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Agriculture record"
+      ],
+      "documentTips": [
+        "Start Planting-season notice only after the identity document matches the spelling held by Ministry of Agriculture.",
+        "Keep the receipt for Animal-health certificate; local counters in Syria ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Planting-season notice",
+          "steps": [
+            {
+              "title": "Confirm Planting-season notice",
+              "body": "Check that Ministry of Agriculture is the body that accepts Planting-season notice for a resident of Syria, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Planting-season notice. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Planting-season notice and save the reference number. Use it if you later ask about Irrigation query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "energy",
+      "name": "Ministry of Energy",
+      "icon": "Zap",
+      "description": "Energy covers electricity and fuel policy of the transitional administration. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Electricity connection query",
+          "description": "Electricity connection query is handled by Ministry of Energy for a resident of Syria."
+        },
+        {
+          "name": "Fuel allocation notice",
+          "description": "Fuel allocation notice is handled by Ministry of Energy for a resident of Syria."
+        },
+        {
+          "name": "Generation licence query",
+          "description": "Generation licence query is handled by Ministry of Energy for a resident of Syria."
+        }
+      ],
+      "commonIssues": [
+        "Electricity connection query does not show the applicant in Syria",
+        "Fuel allocation notice was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Energy record"
+      ],
+      "documentTips": [
+        "Start Electricity connection query only after the identity document matches the spelling held by Ministry of Energy.",
+        "Keep the receipt for Fuel allocation notice; local counters in Syria ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Electricity connection query",
+          "steps": [
+            {
+              "title": "Confirm Electricity connection query",
+              "body": "Check that Ministry of Energy is the body that accepts Electricity connection query for a resident of Syria, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Electricity connection query. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Electricity connection query and save the reference number. Use it if you later ask about Generation licence query."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
